@@ -4,7 +4,6 @@ export default function ScaleVisibilityLandingPage() {
         auditPlus: "https://buy.stripe.com/bJe3cvd1K65nbSxfYl6Na05"
     };
 
-    const contactLink = "mailto:contact@scalevisibility.fr";
 
     const auditAxes = [
         {
